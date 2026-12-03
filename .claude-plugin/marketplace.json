@@ -11,7 +11,7 @@
         "source": "git-subdir",
         "url": "datashard-ai/plugins",
         "path": "plugins/datashard",
-        "sha": "807c97a3c61fa2b8021debcd34db6894edd9d7e2"
+        "sha": "aab19910af7c35abfeeaa4b58166055ab149cad7"
       },
       "description": "Connect to your company's Datashard knowledge base."
     },
@@ -21,7 +21,7 @@
         "source": "git-subdir",
         "url": "datashard-ai/plugins",
         "path": "plugins/mnem0nic",
-        "sha": "807c97a3c61fa2b8021debcd34db6894edd9d7e2"
+        "sha": "aab19910af7c35abfeeaa4b58166055ab149cad7"
       },
       "description": "Personal memory for Claude Code and Codex: search earlier sessions, save checkpoints, resume tasks. Needs the mnem0nic program (Mac with Apple silicon), installed with its own installer."
     }
