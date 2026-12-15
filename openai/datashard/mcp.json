@@ -3,11 +3,11 @@
   "mcpServers": {
     "datashard": {
       "type": "streamable-http",
-      "url": "https://demo.datashard.ai/mcp",
+      "url": "https://demo.example.invalid/mcp",
       "extensions": {
         "com.openai": {
           "urlTemplates": [
-            "https://{tenant}.datashard.ai/mcp"
+            "https://{tenant}.example.invalid/mcp"
           ],
           "auth": {
             "type": "oauth",

@@ -8,7 +8,7 @@ In ChatGPT, open Plugins, select +, then Add custom MCP server (availability dep
 
 ## Public distribution
 
-The checked-in MCP manifest is a **template candidate**, not a production endpoint: the example URL is illustrative, and the proposed host pattern must be confirmed against the actual public deployment convention. Dynamic client registration (DCR) must be supported by the real endpoint. OpenAI limits templates to developers it already trusts; obtain eligibility before submitting a template.
+The checked-in MCP manifest is a **template candidate**, not a production endpoint: the example.invalid URL and pattern are deliberately non-resolvable and must be replaced at build time using the confirmed public deployment convention. Dynamic client registration (DCR) must be supported by the real endpoint. OpenAI limits templates to developers it already trusts; obtain eligibility before submitting a template.
 
 Alternatively use a single real public MCP endpoint with server-side tenant authorization, or a fixed endpoint for an authorized installation. Do not route requests by an untrusted model-supplied tenant identifier. Do not publish private installation URLs. A fixed submission requires explicit OAuth authorization, token and registration URLs for DCR. The build script supports either mode without changing the server.
 

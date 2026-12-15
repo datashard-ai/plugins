@@ -172,3 +172,12 @@ The directory validator also reports missing licensing metadata, listing icons a
 Datashard privacy-policy metadata. Resolve those before submitting to that directory;
 ordinary manifest validation does not certify directory eligibility. No product
 licensing terms have been invented as part of this packaging change.
+
+## OpenAI distribution
+
+The separate `openai/` target is a public directory submission candidate, not a Claude
+marketplace package. Its reviewed file paths are explicitly allowed by the tracked-file
+check. Follow [openai/README.md](openai/README.md) for building the ZIP. Increment
+its portable version on changes; require human approval and the same seven-day soak
+before any public upload. No agent approves, merges, or uploads a guarded change.
+The existing marketplace pins and client packages are unaffected.
