@@ -107,6 +107,12 @@ recorded through the `mnem0nic` command. See the
 [mnem0nic guide](plugins/mnem0nic/README.md) and the
 [Datashard setup guide](plugins/datashard/README.md).
 
+## ChatGPT / OpenAI Plugins Directory
+
+For direct custom MCP setup in ChatGPT and the separate portable plugin distribution
+candidate, see [OpenAI integration](openai/README.md). Public directory publication
+is not yet available; existing Codex marketplace installation is unchanged.
+
 ## What is distributed
 
 This repository contains readable integration manifests, skills, setup scripts and

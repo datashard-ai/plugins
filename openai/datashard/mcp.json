@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "datashard": {
+      "type": "streamable-http",
+      "url": "https://demo.datashard.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "urlTemplates": [
+            "https://{tenant}.datashard.ai/mcp"
+          ],
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
