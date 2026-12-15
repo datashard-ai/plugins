@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "datashard",
+  "version": "0.1.0",
+  "description": "Search and maintain your company's verified knowledge through Datashard MCP.",
+  "author": {
+    "name": "Xibit Digital",
+    "url": "https://github.com/datashard-ai"
+  },
+  "homepage": "https://github.com/datashard-ai/plugins",
+  "repository": "https://github.com/datashard-ai/plugins",
+  "keywords": [
+    "knowledge base",
+    "MCP",
+    "Datashard"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Datashard",
+        "shortDescription": "Verified company knowledge",
+        "longDescription": "Search your company's verified facts, decisions and runbooks, and prepare knowledge updates for approval. Requires access to a Datashard deployment. Available tools depend on your permissions in that deployment.",
+        "developerName": "Xibit Digital",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "What has the company already decided about this?",
+          "Find the latest verified runbook for this system.",
+          "Draft a fact to save after I approve its exact text."
+        ]
+      }
+    }
+  }
+}
