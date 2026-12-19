@@ -68,9 +68,10 @@ verified. When they disagree, quote both and treat the Datashard fact as the ver
   Note the fact's id instead, and read it again when needed.
 - A claude-mem note reaches Datashard only through the `save-to-datashard` skill, with the person's yes.
 - Keep Datashard's answers out of claude-mem's automatic notes: add `mcp__datashard__brief`, `mcp__datashard__search`,
-  `mcp__datashard__read`, `mcp__datashard__fetch`, `mcp__datashard__changes`, `mcp__datashard__save` and
-  `mcp__datashard__flag` to `CLAUDE_MEM_SKIP_TOOLS` in `~/.claude-mem/settings.json`, comma-separated. It matches whole
-  names, so list all seven.
+  `mcp__datashard__read`, `mcp__datashard__fetch`, `mcp__datashard__changes`, `mcp__datashard__save`,
+  `mcp__datashard__flag`, `mcp__datashard__review`, `mcp__datashard__call_agent`, `mcp__datashard__agent_draft` and
+  `mcp__datashard__get_skill` to `CLAUDE_MEM_SKIP_TOOLS` in `~/.claude-mem/settings.json`, comma-separated. It matches
+  whole names, so list all eleven.
 
 ## gh0stwriter
 
