@@ -19,8 +19,8 @@ const decides = (decision, permissionDecision, message) => assert.equal(decision
 
 const template = read(join(plugin, 'templates/DATASHARD.md'));
 const init = read(join(plugin, 'skills/init/SKILL.md'));
-// The seven tools Datashard's MCP server registers.
-const serverTools = ['brief', 'changes', 'fetch', 'flag', 'read', 'save', 'search'];
+// The eleven tools Datashard's MCP server registers.
+const serverTools = ['agent_draft', 'brief', 'call_agent', 'changes', 'fetch', 'flag', 'get_skill', 'read', 'review', 'save', 'search'];
 
 describe("the package's copies of its templates", () => {
   it('keeps the DATASHARD.md that Codex init fills in equal to the one Claude Code init fills in', () => {
@@ -525,7 +525,7 @@ describe('/datashard:init', () => {
     }
   });
 
-  it("knows the server's seven tools, in the template and as the plugin names them", () => {
+  it("knows the server's eleven tools, in the template and as the plugin names them", () => {
     for (const tool of serverTools) {
       contains(template, `mcp__datashard__${tool}`);
       contains(init, `mcp__plugin_datashard_datashard__${tool}`);

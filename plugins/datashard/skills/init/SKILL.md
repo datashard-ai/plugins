@@ -85,8 +85,12 @@ this, keeping the backticks around each value:
 | `mcp__datashard__changes` | `mcp__plugin_datashard_datashard__changes` |
 | `mcp__datashard__save` | `mcp__plugin_datashard_datashard__save` |
 | `mcp__datashard__flag` | `mcp__plugin_datashard_datashard__flag` |
+| `mcp__datashard__review` | `mcp__plugin_datashard_datashard__review` |
+| `mcp__datashard__call_agent` | `mcp__plugin_datashard_datashard__call_agent` |
+| `mcp__datashard__agent_draft` | `mcp__plugin_datashard_datashard__agent_draft` |
+| `mcp__datashard__get_skill` | `mcp__plugin_datashard_datashard__get_skill` |
 
-The last seven rows are the claude-mem section's tool names: the names Claude Code gives the plugin's tools. They wrap
+The last eleven rows are the claude-mem section's tool names: the names Claude Code gives the plugin's tools. They wrap
 across lines in the template; rewrap the bullet after replacing them.
 
 **Existing file:** change only the `## This project` block, up to the next `##` heading, adding its `- Install:` line
@@ -150,9 +154,9 @@ Then:
 - **Neither:** change nothing.
 
 **Keep Datashard out of claude-mem,** if `~/.claude-mem/settings.json` exists. Its `CLAUDE_MEM_SKIP_TOOLS` is one
-comma-separated string, matched on whole names. Offer to append the seven `mcp__plugin_datashard_datashard__…` names it
+comma-separated string, matched on whole names. Offer to append the eleven `mcp__plugin_datashard_datashard__…` names it
 lacks, after the names already there, showing the value before and after. If the person keeps a `datashard` server
-added by hand (step 1), offer its seven `mcp__datashard__…` names too. On a yes, change that value and nothing else in
+added by hand (step 1), offer its eleven `mcp__datashard__…` names too. On a yes, change that value and nothing else in
 the file.
 
 **Suggest mnem0nic,** once, if this is a Mac with Apple silicon (`uname -sm` prints `Darwin arm64`): mnem0nic runs
